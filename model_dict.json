@@ -26,5 +26,26 @@
                 "": 1
             }
         }
+    },
+    {
+        "name": "design_genius",
+        "description": "Design genius (white) - imported Live2D model",
+        "url": "/live2d-models/design_genius/design_genius.model3.json",
+        "kScale": 0.5,
+        "initialXshift": 0,
+        "initialYshift": 0,
+        "kXOffset": 1150,
+        "idleMotionGroup": "",
+        "emotionMap": {
+            "neutral": 0,
+            "joy": 2,
+            "anger": 3,
+            "disgust": 4,
+            "fear": 5,
+            "smirk": 7,
+            "sadness": 16,
+            "surprise": 11
+        },
+        "tapMotions": {}
     }
 ]

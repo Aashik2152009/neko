@@ -1,0 +1,108 @@
+{
+    "Version": 3,
+    "FileReferences": {
+        "Moc": "design_genius.moc3",
+        "Textures": [
+            "design_genius.4096/texture_00.png",
+            "design_genius.4096/texture_01.png",
+            "design_genius.4096/texture_02.png"
+        ],
+        "Physics": "design_genius.physics3.json",
+        "DisplayInfo": "design_genius.cdi3.json",
+        "Expressions": [
+            {
+                "Name": "zs1.exp3",
+                "File": "expressions/zs1.exp3.json"
+            },
+            {
+                "Name": "zs11.exp3",
+                "File": "expressions/zs11.exp3.json"
+            },
+            {
+                "Name": "1.exp3",
+                "File": "expressions/1.exp3.json"
+            },
+            {
+                "Name": "2.exp3",
+                "File": "expressions/2.exp3.json"
+            },
+            {
+                "Name": "3.exp3",
+                "File": "expressions/3.exp3.json"
+            },
+            {
+                "Name": "4.exp3",
+                "File": "expressions/4.exp3.json"
+            },
+            {
+                "Name": "5.exp3",
+                "File": "expressions/5.exp3.json"
+            },
+            {
+                "Name": "6.exp3",
+                "File": "expressions/6.exp3.json"
+            },
+            {
+                "Name": "7.exp3",
+                "File": "expressions/7.exp3.json"
+            },
+            {
+                "Name": "10.exp3",
+                "File": "expressions/10.exp3.json"
+            },
+            {
+                "Name": "12.exp3",
+                "File": "expressions/12.exp3.json"
+            },
+            {
+                "Name": "sy.exp3",
+                "File": "expressions/sy.exp3.json"
+            },
+            {
+                "Name": "13.exp3",
+                "File": "expressions/13.exp3.json"
+            },
+            {
+                "Name": "14.exp3",
+                "File": "expressions/14.exp3.json"
+            },
+            {
+                "Name": "144.exp3",
+                "File": "expressions/144.exp3.json"
+            },
+            {
+                "Name": "8.exp3",
+                "File": "expressions/8.exp3.json"
+            },
+            {
+                "Name": "kuku.exp3",
+                "File": "expressions/kuku.exp3.json"
+            }
+        ],
+        "Motions": {
+            "": [
+                {
+                    "File": "motions/idle.motion3.json"
+                }
+            ]
+        }
+    },
+    "Groups": [
+        {
+            "Target": "Parameter",
+            "Name": "EyeBlink",
+            "Ids": [
+                "ParamEyeLOpen",
+                "ParamEyeROpen"
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Name": "LipSync",
+            "Ids": [
+                "ParamMouthOpenY"
+            ]
+        }
+    ],
+    "HitAreas": []
+}
