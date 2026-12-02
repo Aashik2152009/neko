@@ -139,6 +139,15 @@ This content uses sample data owned and copyrighted by Live2D Inc. The sample da
 
 Note: For commercial use, especially by medium or large-scale enterprises, the use of these Live2D sample models may be subject to additional licensing requirements. If you plan to use this project commercially, please ensure that you have the appropriate permissions from Live2D Inc., or use versions of the project without these models.
 
+## 🎨 Custom Content Credits
+
+This repository includes custom assets created by the repository owner:
+
+- **Live2D Model**: `design_genius_white` — Custom Live2D avatar model (Design Genius White)
+- **Voice Sample**: `models/character_voice_sample.wav` — Custom voice reference file for voice cloning
+- **Configuration**: `conf.yaml` — Custom configuration (gitignored, contains your API keys)
+
+These assets are original creations and are included as part of this fork/customization.
 
 ## Contributors
 Thanks our contributors and maintainers for making this project possible.

@@ -687,6 +687,7 @@ class TTSConfig(I18nMixin):
         "azure_tts",
         "bark_tts",
         "edge_tts",
+        "pyttsx3_tts",
         "cosyvoice_tts",
         "cosyvoice2_tts",
         "melo_tts",
@@ -707,6 +708,7 @@ class TTSConfig(I18nMixin):
     azure_tts: Optional[AzureTTSConfig] = Field(None, alias="azure_tts")
     bark_tts: Optional[BarkTTSConfig] = Field(None, alias="bark_tts")
     edge_tts: Optional[EdgeTTSConfig] = Field(None, alias="edge_tts")
+    pyttsx3_tts: Optional[Dict] = Field(None, alias="pyttsx3_tts")
     cosyvoice_tts: Optional[CosyvoiceTTSConfig] = Field(None, alias="cosyvoice_tts")
     cosyvoice2_tts: Optional[Cosyvoice2TTSConfig] = Field(None, alias="cosyvoice2_tts")
     melo_tts: Optional[MeloTTSConfig] = Field(None, alias="melo_tts")
@@ -734,6 +736,7 @@ class TTSConfig(I18nMixin):
         "azure_tts": Description(en="Configuration for Azure TTS", zh="Azure TTS 配置"),
         "bark_tts": Description(en="Configuration for Bark TTS", zh="Bark TTS 配置"),
         "edge_tts": Description(en="Configuration for Edge TTS", zh="Edge TTS 配置"),
+        "pyttsx3_tts": Description(en="Configuration for pyttsx3 TTS (offline, no API key)", zh="pyttsx3 TTS 配置（离线，无需 API 密钥）"),
         "cosyvoice_tts": Description(
             en="Configuration for Cosyvoice TTS", zh="Cosyvoice TTS 配置"
         ),
@@ -782,6 +785,8 @@ class TTSConfig(I18nMixin):
             values.bark_tts.model_validate(values.bark_tts.model_dump())
         elif tts_model == "edge_tts" and values.edge_tts is not None:
             values.edge_tts.model_validate(values.edge_tts.model_dump())
+        elif tts_model == "pyttsx3_tts":
+            pass  # pyttsx3 requires no configuration
         elif tts_model == "cosyvoice_tts" and values.cosyvoice_tts is not None:
             values.cosyvoice_tts.model_validate(values.cosyvoice_tts.model_dump())
         elif tts_model == "cosyvoice2_tts" and values.cosyvoice2_tts is not None:

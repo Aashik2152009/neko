@@ -1,30 +1,22 @@
 [
     {
-        "name": "mao_pro",
-        "description": "",
-        "url": "/live2d-models/mao_pro/runtime/mao_pro.model3.json",
+        "name": "design_genius_white",
+        "description": "Design Genius White Live2D model - custom character",
+        "url": "/live2d-models/design_genius_white/design_genius_white.model3.json",
         "kScale": 0.5,
         "initialXshift": 0,
         "initialYshift": 0,
         "kXOffset": 1150,
-        "idleMotionGroupName": "Idle",
+        "idleMotionGroupName": "",
         "emotionMap": {
             "neutral": 0,
-            "anger": 2,
-            "disgust": 2,
-            "fear": 1,
-            "joy": 3,
-            "smirk": 3,
+            "joy": 2,
             "sadness": 1,
-            "surprise": 3
+            "anger": 2,
+            "surprise": 9,
+            "fear": 10,
+            "disgust": 11
         },
-        "tapMotions": {
-            "HitAreaHead": {
-                "": 1
-            },
-            "HitAreaBody": {
-                "": 1
-            }
-        }
+        "tapMotions": {}
     }
 ]

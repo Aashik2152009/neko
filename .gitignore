@@ -7,8 +7,7 @@ conf.yaml
 
 # ignore non-default live2d models
 /live2d-models/*
-!/live2d-models/mao_pro
-!/live2d-models/shizuku
+!/live2d-models/design_genius_white
 
 # ignore non-default character configs
 /characters/*
@@ -55,6 +54,7 @@ asset
 models/*
 !models/piper_voice
 models/piper_voice/*
+!models/character_voice_sample.wav
 
 
 # Legacy and specific directories
