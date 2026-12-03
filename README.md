@@ -1,4 +1,4 @@
-![Akira.ai Banner](./assets/banner.jpg)
+
 
 # Akira.ai
 
