@@ -1,6 +1,6 @@
 
 
-# Akira.ai
+# neko.ai
 
 A fun AI VTuber and helper with a custom Live2D avatar.
 
